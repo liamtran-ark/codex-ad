@@ -44,11 +44,11 @@ complete. See [ChatGPT plugin usage](https://learn.chatgpt.com/docs/plugins).
 Paste into a local Codex chat:
 
 ```text
-Install the codex-ad plugin from https://github.com/markus-404/codex-ad
+Install the codex-ad plugin from https://github.com/liamtran-ark/codex-ad
 for my local Codex environment. Perform the setup for me.
 
 Check whether the Codex CLI is available. If it is, run:
-codex plugin marketplace add markus-404/codex-ad
+codex plugin marketplace add liamtran-ark/codex-ad
 codex plugin add codex-ad@codex-ad
 codex plugin list
 
@@ -64,7 +64,7 @@ ad-brainstorm, ad-maker, and ad-maker2.
 Paste into a local Codex chat with the plugin already installed:
 
 ```text
-Update my local codex-ad plugin from markus-404/codex-ad.
+Update my local codex-ad plugin from liamtran-ark/codex-ad.
 First inspect the installed version with codex plugin list and the configured
 source with codex plugin marketplace list.
 If the source differs from this repository or is intentionally pinned, explain
@@ -84,7 +84,7 @@ Select **Plugin Creator** with `@`, then paste:
 
 ```text
 Use Plugin Creator to create a persistent codex-ad plugin from
-https://github.com/markus-404/codex-ad in my account. Do the packaging and
+https://github.com/liamtran-ark/codex-ad in my account. Do the packaging and
 creation for me; do not ask me to open Terminal or install Codex CLI.
 
 First check for an existing codex-ad plugin that I own. If one exists, use its
@@ -120,7 +120,7 @@ if discovery cannot identify it unambiguously.
 
 ```text
 Use Plugin Creator to update my existing codex-ad plugin from
-https://github.com/markus-404/codex-ad. Update the same persistent plugin;
+https://github.com/liamtran-ark/codex-ad. Update the same persistent plugin;
 do not create a duplicate or change its sharing.
 
 Resolve its exact plugin ID and read its current source and current release ID.
