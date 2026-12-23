@@ -1,5 +1,7 @@
 # codex-ad
 
+[![tests](https://github.com/liamtran-ark/codex-ad/actions/workflows/tests.yml/badge.svg)](https://github.com/liamtran-ark/codex-ad/actions/workflows/tests.yml)
+
 `codex-ad` provides three ad-creative skills for **Codex and ChatGPT Work**.
 
 | Skill | What it does | Start it with |
